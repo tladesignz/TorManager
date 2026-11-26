@@ -1,5 +1,8 @@
 # TorManager
 
+## 1.1.3
+- Updated Snowflake dependency to 2.15.4.
+
 ## 1.1.2
 - Updated Tor.framework dependency to 409.17.1 (Tor 0.4.9.17).
 
