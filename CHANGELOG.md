@@ -1,5 +1,9 @@
 # TorManager
 
+## 1.1.4
+- Updated Lyrebird to version 0.10.1.
+- Updated Tor.framework dependency to 409.18.1 (Tor 0.4.9.18).
+
 ## 1.1.3
 - Updated Snowflake dependency to 2.15.4.
 
